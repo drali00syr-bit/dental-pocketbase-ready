@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: dental-clinic-pb
+    env: docker
+    plan: free
+    docker:
+      dockerfile: Dockerfile
